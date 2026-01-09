@@ -1,0 +1,180 @@
+.nav{
+    background-color:rgb(246, 233, 233) ;
+}
+.but{
+background-color: rgb(207, 170, 241);
+border-radius: 20px 3px;
+text-align: center;
+height: max-content;
+text-decoration: none;
+padding: 10px;
+}
+.back{
+    background-color: rgb(246, 233, 233) ;
+}
+.butt{
+    background-color: rgb(245, 175, 175);
+    border-radius: 20px 3px;
+    padding: 5px;
+    text-decoration: none;
+}
+.butt a{
+    text-decoration: none;
+}
+.card{
+    border: 1px solid rgb(245, 175, 175);
+    width: 300px;
+    border-radius: 40px 3px;
+}
+.card-img-top{
+    border: 1px solid white;
+    border-radius: 40px 3px;
+    width: 200px;
+    margin-left: 20px;
+}
+.dis{
+    border: 1px solid;
+    width: 50px;
+    background-color: black;
+    color: white;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.box{
+    border: 1px solid rgb(238, 236, 236);
+    height: 450px;
+    width: 190vh;
+background-color: aliceblue;
+    margin-left: 30px;
+}
+.card{
+    background-color:rgb(245, 175, 175); 
+    justify-content: space-between;
+    display: flex;
+}
+.more{
+    border: 1px solid rgb(244, 222, 222);
+    width: 200px;
+    padding: 10px;
+    background-color:rgb(186, 180, 180); 
+}
+.n{
+    border: 1px solid white;
+    width: 50px;
+    padding: 5px;
+    margin-left: 10px;
+    background-color: white;
+}
+.n1{
+    border: 1px solid white;
+    width: 50px;
+    padding: 5px;
+    margin-left: 10px;
+    background-color: white;
+    margin-top: 120px;
+}
+.cc{
+    border: 1px solid rgb(246, 244, 244);
+    margin-top: 30px;
+    background-color: rgb(214, 156, 133);
+}
+.feed{
+    border: 1px solid rgb(215, 214, 214);;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    padding-left: 20px;
+    background-color: rgb(215, 214, 214);
+}.email{
+    border: 1px solid  white ;
+    width: 200px;
+    padding: 10px;
+    margin-left: 400px;
+    background-color: white;
+}
+.sub{
+    border: 1px solid;
+    width: 200px;
+    padding: 10px;
+background-color: rgb(252, 116, 116);
+}
+.foot1{
+    line-height: 15px;
+}
+
+.name{
+    width: 200px;
+    height: 50px;
+}
+.ma{
+    width: 600px;
+}
+.u{
+    border: 1px solid green;
+    padding: 10px;
+    background-color: green;
+}
+.last{
+    border: 1px solid blanchedalmond ;
+    background-color: blanchedalmond;
+}
+.btn{
+    padding: 0%;
+    height: fit-content;
+    margin-left: 20px;
+}
+.feet1{
+    background-color: rgb(249, 225, 225);
+}
+.feet{
+    justify-content: space-between;
+}
+.pic{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.qty{
+    border: 1px solid rgb(177, 176, 176);;
+    width: 150px;
+    padding: 5px;
+    background-color: rgb(177, 176, 176);
+}
+.car{
+    border: 1px solid rgb(250, 131, 57);
+    width: 150px;
+    padding: 5px;
+    background-color: rgb(245, 150, 95);
+}
+.now{
+    border: 1px solid rgb(250, 150, 173);
+    width: 150px;
+    padding: 5px;
+    background-color: rgb(250, 150, 173);
+}.tx{
+    margin-left: 200px;
+    margin-top: 0%;
+}
+.bot{
+    border: 1px solid rgb(250, 192, 192);
+    width: 180vh;
+    padding: 10px;
+    background-color: rgb(250, 192, 192);
+}
+.to{
+    margin-left:600px;
+    padding: 10px;
+}
+.box1{
+    border: 1px solid  ;
+    width: 1000px;
+    height: 300px;
+    margin-left: 100px;
+    background-color: rgb(254, 219, 219);
+}
+.em{
+    width:150px ;
+
+}
+.em{
+    margin-left: 500px;
+}
